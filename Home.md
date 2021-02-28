@@ -1,5 +1,6 @@
 Welcome to the SAM_Excel wiki!
 
+* [Write](Write)
 # WRITE
 
 ### Case 1
