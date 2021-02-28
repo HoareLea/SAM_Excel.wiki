@@ -1,6 +1,7 @@
 Welcome to the SAM_Excel wiki!
 
 * [Write](Write)
+* [Read](Read)
 
 # WRITE
 
