@@ -2,5 +2,5 @@
 
 - _Introduction to SAM Excel_:   
 [**Write**](Write)  
-[**Read**](Read) 
+[**Read**](Read)  
 [**Run Excel Macro**](Run Excel Macro) 
