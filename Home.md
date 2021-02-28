@@ -1,7 +1,7 @@
 Welcome to the SAM_Excel wiki!
 
 * [Write](Write)
-* [Run Excel Macro](Run Excel Macro)
+
 # WRITE
 
 ### Case 1
