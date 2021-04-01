@@ -2,8 +2,8 @@
 
 ## So - what is SAM_Excel? ![SAM_Excel](https://github.com/HoareLea/SAM_Excel/blob/master/Grasshopper/SAM.Core.Grasshopper.Excel/Resources/SAM_Excel.png)
 
-It is a toolkit that allows connecting SAM, GH with Excel.
-To install SAM just download and run [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases)
+SAM_Excel is a toolkit that allows GH and SAM to connect with Excel.
+To install SAM, just download and run the [SAM Installer](https://github.com/HoareLea/SAM_Deploy/releases)
 
 ## Getting Started
 * [Write](Write)
